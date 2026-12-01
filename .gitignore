@@ -1,0 +1,6 @@
+out/
+output/
+node_modules/
+.DS_Store
+art-raw/
+previews-png/
